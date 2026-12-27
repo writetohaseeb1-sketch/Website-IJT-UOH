@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Raw source media archives (~1.65 GB)
+IJT UOH/
+Gaza March UOH Data/
+
+# Duplicate root images (already copied into public/ as logo-uoh.jpg & logo-ijt.jpg)
+250px-University_of_Haripur_(logo).jpg
+FB_IMG_1756745401872.jpg
+
+# Heavy gallery images and videos in public/media (~214 MB, including >100 MB video)
+# Note: public/logo-ijt.jpg and public/logo-uoh.jpg (~54 KB total) stay tracked for the UI/favicon
+public/media/
+
+# Large media & archive file types (safety guard against accidental GitHub bloat)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.zip
+*.rar
+*.7z
+
+# Python cache (from scripts/)
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+desktop.ini

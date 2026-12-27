@@ -1,0 +1,50 @@
+{
+  "central": [
+    {
+      "id": "lead-c1",
+      "name": "Dr. Waseem Haider",
+      "designation": "Nazim-e-Aala (Central President)",
+      "level": "Central Leadership (Markaz)",
+      "tenure": "2026 - Present",
+      "photo": "/media/photos/item_photo_1.jpg",
+      "bio": "Leading Islami Jamiat-e-Talaba nationwide, advocating for quality education, student rights, and Islamic values across all Pakistani universities.",
+      "quote": "Empowering youth through knowledge, moral character, and selfless service to Islamic values."
+    }
+  ],
+  "provincial": [
+    {
+      "id": "lead-p1",
+      "name": "Br. Asfandyar Izzat",
+      "designation": "KPK President (Nazim Suba KP)",
+      "level": "Provincial Leadership (KP)",
+      "tenure": "2026 - Present",
+      "photo": "/media/photos/item_photo_2.jpg",
+      "bio": "Supervising student affairs, university chapters, and campus rights movements across Khyber Pakhtunkhwa universities.",
+      "quote": "Standing firmly for student welfare and academic excellence in Khyber Pakhtunkhwa."
+    }
+  ],
+  "city": [
+    {
+      "id": "lead-z1",
+      "name": "Br. Usama Ibrar",
+      "designation": "President Haripur Maqam (Nazim Zila / Maqam)",
+      "level": "City / District Leadership",
+      "tenure": "2026 - Present",
+      "photo": "/media/photos/item_photo_3.jpg",
+      "bio": "Managing Haripur district student chapters, inter-college events, and local youth welfare initiatives.",
+      "quote": "Uniting the vibrant student community of Haripur for educational and moral leadership."
+    }
+  ],
+  "chapter": [
+    {
+      "id": "lead-u1",
+      "name": "Br. Mansoor Ali Tanoli",
+      "designation": "President University of Haripur (Nazim Chapter UOH)",
+      "level": "University Chapter Leadership",
+      "tenure": "2026 - Present",
+      "photo": "/media/mansoor_ali_tanoli.jpg",
+      "bio": "Leading the University of Haripur chapter. Dedicated to student rights, campus welfare, hostel facilities, and academic advocacy.",
+      "quote": "We stand committed to serving every student at UOH with integrity, dedication, and open doors."
+    }
+  ]
+}
